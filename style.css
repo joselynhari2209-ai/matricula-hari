@@ -1,0 +1,192 @@
+body {
+    background-color: #fff7fb;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #d36aa3;
+    margin-top: 30px;
+    text-shadow: 1px 1px 2px #ffd6e9;
+}
+
+.contenedor {
+    background-color: #ffffff;
+    max-width: 900px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(220, 120, 170, 0.2);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 600;
+    color: #b04b84;
+}
+
+input,
+select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #e2a9c1;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #d36aa3;
+    box-shadow: 0 0 5px #f4b9d5;
+}
+
+.seccion {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.botones {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+button {
+    background-color: #d36aa3;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #b8528e;
+}
+
+#mensajeError {
+    color: #e04f5f;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 5px;
+}
+
+#mensajeExito {
+    color: #58b368;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 5px;
+    display: none;
+}
+
+table {
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #f3cde0;
+}
+
+th {
+    background-color: #fce6f1;
+    color: #b04b84;
+}
+
+tr:nth-child(even) {
+    background-color: #fff0f7;
+}
+
+.numero {
+    font-weight: bold;
+    color: #b04b84;
+}
+
+
+/* 🌸 Diseño responsivo para celulares y tablets */
+@media (max-width: 768px) {
+    .contenedor {
+        width: 95%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.6em;
+        text-align: center;
+        padding: 10px;
+    }
+
+    form {
+        gap: 10px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input, select {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .botones {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    table {
+        font-size: 12px;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        border-radius: 10px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* 📱 Ajuste extra para pantallas pequeñas (celulares más chicos) */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.4em;
+    }
+
+    .contenedor {
+        padding: 15px;
+    }
+
+    button {
+        font-size: 14px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+}

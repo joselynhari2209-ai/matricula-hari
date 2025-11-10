@@ -1,0 +1,85 @@
+/* Fondo decorativo suave */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe5f0, #fff7fb);
+    background-image: url('https://i.imgur.com/ZMsJTxW.png'),
+                      linear-gradient(135deg, #ffe5f0, #fff7fb);
+    background-repeat: repeat;
+    background-size: 200px 200px, cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tarjeta central */
+.tarjeta {
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(200, 100, 150, 0.3);
+    animation: fadeIn 1s ease-in;
+}
+
+/* Animación suave al aparecer */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Título */
+h1 {
+    color: #d36aa3;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px #ffd6e9;
+}
+
+/* Texto */
+p {
+    color: #b04b84;
+    font-size: 1.1em;
+    margin-bottom: 25px;
+}
+
+/* Botón */
+button {
+    background-color: #d36aa3;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #b8528e;
+    transform: scale(1.05);
+}
+
+/* Responsivo para celular */
+@media (max-width: 600px) {
+    .tarjeta {
+        width: 85%;
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 1.7em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    button {
+        width: 100%;
+        font-size: 0.95em;
+    }
+}

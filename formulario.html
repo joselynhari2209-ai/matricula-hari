@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula Escolar 💕</title>
+    <!-- Enlace al archivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌷 Formulario de Matrícula 🌷</h1>
+
+    <div class="contenedor">
+        <form id="formMatricula">
+            <label>Nombre completo *</label>
+            <input type="text" id="nombre" placeholder="Ej: Sofía Hernández López">
+
+            <label>Cédula o ID *</label>
+            <input type="text" id="cedula" placeholder="Ej: 1-2345-6789">
+
+            <label>Fecha de nacimiento</label>
+            <input type="date" id="nacimiento">
+
+            <label>Grado a matricular</label>
+            <select id="grado">
+                <option value="">Seleccione</option>
+                <option>1°</option>
+                <option>2°</option>
+                <option>3°</option>
+                <option>4°</option>
+                <option>5°</option>
+                <option>6°</option>
+            </select>
+
+            <label>Encargada *</label>
+            <input type="text" id="encargado" placeholder="Ej: Mamá o tutora">
+
+            <label>Teléfono de contacto *</label>
+            <input type="tel" id="telefono" placeholder="Ej: 8888-9999">
+
+            <label>Correo electrónico</label>
+            <input type="email" id="correo" placeholder="Ej: ejemplo@email.com">
+
+            <label>Sección</label>
+            <div class="seccion">
+                <input type="radio" name="seccion" value="A"> A
+                <input type="radio" name="seccion" value="B"> B
+                <input type="radio" name="seccion" value="C"> C
+            </div>
+
+            <div class="botones">
+                <button type="submit">💖 Matricular</button>
+                <button type="reset">🧼 Borrar</button>
+            </div>
+
+            <p id="mensajeError"></p>
+            <p id="mensajeExito"></p>
+        </form>
+
+        <table id="tablaEstudiantes">
+            <thead>
+                <tr>
+                    <th># Matrícula</th>
+                    <th>Nombre</th>
+                    <th>Cédula</th>
+                    <th>Fecha Nac.</th>
+                    <th>Grado</th>
+                    <th>Encargada</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                    <th>Sección</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+<div class="volver-container">
+    <button onclick="volverInicio()">🌷 Volver</button>
+</div>
+
+<script>
+    function volverInicio() {
+        window.location.href = "index.html"; // Redirige a la pantalla de inicio
+    }
+</script>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
